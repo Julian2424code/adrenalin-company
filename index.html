@@ -12,8 +12,8 @@
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Martian+Mono:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,39 +62,65 @@
 <main>
 
   <section class="hero">
-    <img class="hero-bg" src="img/bagjump-openbeatz-1-lg.jpg" alt="Sprung vom Bagjump-Turm beim OpenBeatz Festival: eine Person fällt rücklings auf das Luftkissen zu" fetchpriority="high">
-    <div class="drop-scale" aria-hidden="true">
-      <span>10 m</span><span>9</span><span>8</span><span>7</span><span>6</span>
-      <span>5</span><span>4</span><span>3</span><span>2</span><span>1</span>
-      <span class="zero">0 — Landung</span>
-    </div>
-    <div class="hero-content">
-      <div class="wrap">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
         <p class="tag">Eventattraktionen · Wien · Europaweit im Einsatz</p>
-        <h1>Zehn Meter <span class="acid">freier Fall.</span></h1>
+        <h1>Zehn Meter<br><span class="mark">freier Fall.</span></h1>
         <p class="lead">Die Adrenalin Company bringt <strong>Bagjump, Bungee Run, Kletterwand &amp; Co</strong> direkt auf dein Event — Festival, Firmenfeier, Schulfest oder Messe. Aufbau, Betreuung und Abbau inklusive.</p>
         <div class="hero-ctas">
           <a class="btn btn-acid" href="kontakt.html">Attraktion anfragen</a>
           <a class="btn btn-ghost" href="index.html#attraktionen">Was gibt's alles?</a>
         </div>
       </div>
+      <div class="hero-photo">
+        <div class="drop-scale" aria-hidden="true">
+          <span>10 m</span><span>8</span><span>6</span><span>4</span><span>2</span>
+          <span class="zero">0 — Landung</span>
+        </div>
+        <figure class="hero-photo-frame">
+          <span class="tape tape-tl" aria-hidden="true"></span>
+          <img src="img/bagjump-openbeatz-1-lg.jpg" alt="Sprung vom Bagjump-Turm beim OpenBeatz Festival: eine Person fällt rücklings auf das Luftkissen zu" fetchpriority="high">
+          <figcaption>OpenBeatz Festival · Bagjump AC-01</figcaption>
+          <span class="tape tape-br" aria-hidden="true"></span>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <section class="refbar" aria-label="Referenzen">
-    <div class="wrap refbar-inner">
-      <p class="tag">Im Einsatz bei</p>
-      <img src="img/logos/ikea.svg" alt="IKEA" height="21">
-      <img src="img/logos/fanta.svg" alt="Fanta" height="36">
-      <img src="img/logos/kaercher.svg" alt="Kärcher" height="30">
-      <span class="reflogo"><img src="img/logos/raiffeisen.svg" alt="" height="30">Raiffeisen</span>
-      <img src="img/logos/eskimo.svg" alt="Eskimo" height="44">
-      <span>Österr. Bundesheer</span>
-      <span>Donauinselfest</span>
-      <span>Austria Comic Con</span>
-      <span>OpenBeatz Festival</span>
-      <span>Lakelive Festival</span>
-      <span>4Gamechangers</span>
+  <div class="hazard" aria-hidden="true"></div>
+
+  <section class="case-band" aria-label="Referenzen">
+    <p class="case-label">Tour-Case · Im Einsatz bei</p>
+    <div class="stickers">
+      <span class="sticker s-logo r1"><img src="img/logos/ikea.svg" alt="IKEA"></span>
+      <span class="sticker r2">Donauinselfest</span>
+      <span class="sticker s-logo r3"><img src="img/logos/fanta.svg" alt="Fanta"></span>
+      <span class="sticker s-pill r4">Österr. Bundesheer</span>
+      <span class="sticker s-logo r5"><img src="img/logos/kaercher.svg" alt="Kärcher"></span>
+      <span class="sticker s-round" aria-hidden="true">
+        <svg viewBox="0 0 100 100" role="img" aria-label="Adrenalin-Molekül">
+          <g fill="none" stroke="#131408" stroke-width="3" stroke-linecap="round">
+            <path d="M34 36 L49 45 L49 63 L34 72 L19 63 L19 45 Z"/>
+            <path d="M31 41.5 L31 41.5 M44.5 48 L44.5 60 M23.5 48 L23.5 60 M34 40.5 L34 40.5"/>
+            <path d="M49 45 L61 37"/>
+            <path d="M61 37 L61 25"/>
+            <path d="M61 37 L73 44"/>
+            <path d="M73 44 L85 37"/>
+          </g>
+          <g font-family="'Space Mono', monospace" font-size="11" font-weight="700" fill="#131408">
+            <text x="16" y="41" text-anchor="end">HO</text>
+            <text x="16" y="67" text-anchor="end">HO</text>
+            <text x="61" y="20" text-anchor="middle">OH</text>
+            <text x="87" y="34" text-anchor="start">N</text>
+          </g>
+        </svg>
+      </span>
+      <span class="sticker r6">OpenBeatz Festival</span>
+      <span class="sticker s-logo r4"><img src="img/logos/raiffeisen.svg" alt="" height="26"><span style="font-family:inherit">Raiffeisen</span></span>
+      <span class="sticker s-pill r1">Lakelive Festival</span>
+      <span class="sticker s-logo r3"><img src="img/logos/eskimo.svg" alt="Eskimo"></span>
+      <span class="sticker r5">Austria Comic Con</span>
+      <span class="sticker s-pill r2">4Gamechangers</span>
     </div>
   </section>
 
@@ -115,7 +141,7 @@
           </div>
           <span class="att-more">Mehr dazu →</span>
         </a>
-        <a class="att-card pattern reveal" href="bungee-run.html">
+        <a class="att-card pattern acid-card reveal" href="bungee-run.html" data-num="02">
           <div class="att-body">
             <p class="tag">AC-02</p>
             <h3>Bungee Run</h3>
@@ -141,7 +167,7 @@
           </div>
           <span class="att-more">Mehr dazu →</span>
         </a>
-        <a class="att-card pattern reveal" href="trampolin.html">
+        <a class="att-card pattern reveal" href="trampolin.html" data-num="05">
           <div class="att-body">
             <p class="tag">AC-05</p>
             <h3>Trampolin</h3>
@@ -149,7 +175,7 @@
           </div>
           <span class="att-more">Mehr dazu →</span>
         </a>
-        <a class="att-card pattern reveal" href="pumptrack.html">
+        <a class="att-card pattern reveal" href="pumptrack.html" data-num="06">
           <div class="att-body">
             <p class="tag">AC-06</p>
             <h3>Pumptrack</h3>
@@ -157,7 +183,7 @@
           </div>
           <span class="att-more">Mehr dazu →</span>
         </a>
-        <a class="att-card pattern reveal" href="flying-fox.html">
+        <a class="att-card pattern reveal" href="flying-fox.html" data-num="07">
           <div class="att-body">
             <p class="tag">AC-07</p>
             <h3>Flying Fox</h3>
@@ -165,7 +191,7 @@
           </div>
           <span class="att-more">Mehr dazu →</span>
         </a>
-        <a class="att-card pattern reveal" href="crazy-carts.html">
+        <a class="att-card pattern reveal" href="crazy-carts.html" data-num="08">
           <div class="att-body">
             <p class="tag">AC-08</p>
             <h3>Crazy Carts</h3>
@@ -179,8 +205,8 @@
 
   <section class="show-banner reveal">
     <div class="wrap">
-      <div class="big">Show-Jumps<br>bis 35 Meter</div>
-      <p>Für Openings, Bühnenshows und Kampagnen springt das Bagjump-Profiteam aus bis zu 35 Metern Höhe. Dein Publikum wird davon noch lange reden — <a href="kontakt.html" style="color:var(--acid)">frag uns nach einem Showkonzept</a>.</p>
+      <div class="big">Show-Jumps<br>bis <span class="outline">35&nbsp;Meter</span></div>
+      <p>Für Openings, Bühnenshows und Kampagnen springt das Bagjump-Profiteam aus bis zu 35 Metern Höhe. Dein Publikum wird davon noch lange reden — <a href="kontakt.html">frag uns nach einem Showkonzept</a>.</p>
     </div>
   </section>
 
@@ -234,7 +260,7 @@
   <section class="section cta-block" style="padding-top:0">
     <div class="wrap reveal">
       <p class="tag">Kontakt</p>
-      <h2>Hol dir das <span class="acid">Adrenalin</span> auf dein Event.</h2>
+      <h2>Hol dir das <span class="mark">Adrenalin</span> auf dein Event.</h2>
       <div class="cta-contacts">
         <a class="btn btn-acid" href="mailto:office@adrenalincompany.at">office@adrenalincompany.at</a>
         <a class="btn btn-ghost" href="tel:+436506686728">+43 650 66 86 728</a>
@@ -290,6 +316,6 @@
   </div>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>
