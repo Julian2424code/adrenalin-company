@@ -415,28 +415,26 @@ h3 { font-size: clamp(26px, 3vw, 34px); }
 .sticker img {
   height: 30px;
   width: auto;
-  filter: brightness(0);
 }
 
 .sticker img[alt="IKEA"] { height: 20px; }
 .sticker img[alt="Fanta"] { height: 34px; }
 .sticker img[alt="Eskimo"] { height: 40px; }
+.sticker img[alt="Donauinselfest"] { height: 66px; }
+.sticker img[src*="openbeatz"] { height: 44px; }
+.sticker img[alt="Lakelive Festival"] { height: 26px; }
 
 .sticker.s-pill { border-radius: 999px; padding: 14px 26px; }
 
-.sticker.s-acid { background: var(--acid); }
+/* Marken-Sticker mit eigener Grundfarbe: Kärcher/Raiffeisen-Gelb, dunkler
+   Sticker für das weiße OpenBeatz-Logo */
+.sticker.s-gelb { background: #ffed00; }
 
-.sticker.s-round {
-  border-radius: 50%;
-  width: 108px;
-  height: 108px;
-  padding: 0;
-  justify-content: center;
-  background: var(--acid);
-  transform: rotate(8deg);
+.sticker.s-ink {
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: 0 0 0 3px rgba(242, 240, 228, 0.55), 0 3px 0 3px rgba(0, 0, 0, 0.55);
 }
-
-.sticker.s-round svg { width: 74px; height: 74px; }
 
 .r1 { transform: rotate(-2.5deg); }
 .r2 { transform: rotate(1.8deg); }
