@@ -80,10 +80,15 @@ h3 { font-size: clamp(26px, 3vw, 34px); }
 
 .lead strong, .lead b { color: var(--ink); font-weight: 600; }
 
-/* Textmarker: Marken-Grün als durchgezogener Leuchtstift */
+/* Textmarker: Marken-Grün als durchgezogener Leuchtstift.
+   Der Strich deckt nur die untere Zeichenhöhe ab, damit er bei engen
+   Display-Zeilen nicht in die Zeile darüber schneidet. */
 .acid, .mark {
-  background: linear-gradient(100deg,
+  background-image: linear-gradient(100deg,
     transparent 0.5%, var(--acid) 3%, var(--acid) 97.5%, transparent 99%);
+  background-repeat: no-repeat;
+  background-size: 100% 76%;
+  background-position: 0 92%;
   padding: 0 0.08em;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
