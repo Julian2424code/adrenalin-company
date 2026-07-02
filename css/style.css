@@ -311,13 +311,30 @@ h3 { font-size: clamp(24px, 3vw, 32px); font-weight: 700; }
 .refbar-inner {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 14px 28px;
+  align-items: center;
+  gap: 18px 34px;
   padding-top: 26px;
   padding-bottom: 26px;
 }
 
 .refbar .tag { flex-basis: 100%; }
+
+.refbar img {
+  height: 30px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.72;
+  transition: opacity 0.2s ease;
+}
+
+.refbar img:hover { opacity: 1; }
+
+.refbar img[alt="IKEA"] { height: 21px; }
+.refbar img[alt="Fanta"] { height: 36px; }
+.refbar img[alt="Eskimo"] { height: 44px; }
+
+.refbar .reflogo { display: inline-flex; align-items: center; gap: 10px; }
+.refbar .reflogo img { height: 30px; }
 
 .refbar span {
   font-family: var(--font-display);
