@@ -818,8 +818,11 @@ h3 { font-size: clamp(26px, 3vw, 34px); }
 }
 
 @media (max-width: 700px) {
-  .spec { border-left: none; border-top: 1px solid rgba(242, 240, 228, 0.22); }
-  .spec:first-child { border-top: none; }
+  .specs-inner { grid-template-columns: 1fr 1fr; }
+  .spec { border-left: none; border-top: 1px solid rgba(242, 240, 228, 0.22); padding: 18px 16px; }
+  .spec:nth-child(-n+2) { border-top: none; }
+  .spec:nth-child(2n) { border-left: 1px solid rgba(242, 240, 228, 0.22); }
+  .spec dd { font-size: 23px; overflow-wrap: break-word; }
 }
 
 /* Fließtext-Bereich der Detailseiten */
